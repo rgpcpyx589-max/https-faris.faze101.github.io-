@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>اتصل بي</title>
+    <style>
+        body {
+            font-family: "Tahoma";
+            background-color: #f9f9f9;
+            direction: rtl;
+            text-align: center;
+        }
+        form {
+            background-color: #e6ffe6;
+            margin: 50px auto;
+            padding: 20px;
+            width: 300px;
+            border-radius: 10px;
+        }
+        input, textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        input[type="submit"] {
+            background-color: #006400;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        a {
+            color: #006400;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>نموذج الاتصال</h2>
+    <form>
+        <label>الاسم:</label><br>
+        <input type="text" name="name" required><br>
+
+        <label>البريد الإلكتروني:</label><br>
+        <input type="email" name="email" required><br>
+
+        <label>الرسالة:</label><br>
+        <textarea rows="5" name="message" required></textarea><br>
+
+        <input type="submit" value="إرسال">
+    </form>
+
+    <p><a href="index.html">العودة إلى الصفحة الرئيسة</a></p>
+
+</body>
+</html>
